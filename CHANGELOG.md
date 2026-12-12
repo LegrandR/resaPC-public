@@ -345,3 +345,17 @@
  - site d'information : présentation de ResaPC, documentation et démonstration en ligne, sur une adresse dédiée
  - sécurité : la session est mieux protégée ; tout le monde devra se reconnecter une fois, sur le web comme dans l'application mobile
  - corrections et améliorations diverses
+ 
+## v0.34.0 : 2026-12-10
+ - plannings général, laboratoire et consultation : nouveau bouton « Inverser les axes » pour afficher les salles en lignes et les heures en colonnes, en jour comme en semaine ; votre choix est mémorisé
+ - en affichage inversé, toutes les actions habituelles restent disponibles : déplacer, redimensionner, sélectionner, copier-coller, glisser une demande
+ - export PDF possible dans l'affichage inversé, sur le planning général, laboratoire et consultation
+ - page « Disposition des plannings » : les créneaux peuvent avoir une présentation propre à l'affichage inversé, avec un aperçu dans l'éditeur
+ - petits créneaux plus lisibles : textes abrégés et alertes regroupées quand la place manque
+ - application mobile : consultation du planning général (à activer par l'administrateur de l'établissement) et actualisation des listes en glissant vers le bas
+ - planning personnel : une demande acceptée reste visible sur son créneau ; maintenir Ctrl affiche le détail des demandes
+ - messages : une seule entrée « Messages » regroupe toutes les conversations d'un créneau
+ - demandes de matériel : le matériel suit sa séance quand celle-ci est déplacée, même vers une autre semaine
+ - gestion des demandes : refus possible directement depuis la liste ; un refus ne retire plus les séances déjà validées ou passées
+ - corrections et améliorations diverses
+
