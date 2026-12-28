@@ -345,7 +345,7 @@
  - site d'information : présentation de ResaPC, documentation et démonstration en ligne, sur une adresse dédiée
  - sécurité : la session est mieux protégée ; tout le monde devra se reconnecter une fois, sur le web comme dans l'application mobile
  - corrections et améliorations diverses
- 
+
 ## v0.34.0 : 2026-12-10
  - plannings général, laboratoire et consultation : nouveau bouton « Inverser les axes » pour afficher les salles en lignes et les heures en colonnes, en jour comme en semaine ; votre choix est mémorisé
  - en affichage inversé, toutes les actions habituelles restent disponibles : déplacer, redimensionner, sélectionner, copier-coller, glisser une demande
@@ -359,3 +359,46 @@
  - gestion des demandes : refus possible directement depuis la liste ; un refus ne retire plus les séances déjà validées ou passées
  - corrections et améliorations diverses
 
+## v0.34.1 : 2026-12-23
+ - à savoir : sur un ordinateur partagé, chaque compte a désormais ses propres données de travail des plannings (brouillons non enregistrés, presse-papiers, déplacements en attente). Les brouillons laissés avant la mise à jour sont perdus, une seule fois
+ - plannings : préférences d'affichage, « Mes zones », filtres, mode Récurrence et dernière date consultée sont mémorisés pour chaque compte, et non plus pour l'ordinateur
+ - comptes inactifs : un compte sans connexion depuis 12 mois devient un compte sans accès, après un préavis par e-mail au moins 30 jours avant (se connecter suffit à l'annuler). Rien n'est supprimé : le nom, le rôle et le planning restent, et une nouvelle invitation de l'administrateur rend le compte et ses contenus privés à son auteur
+ - assistant « Nouvelle année » : nouvelle étape « Comptes inactifs », pour vérifier la liste et conserver les comptes à garder
+ - notes de protocole : les visibilités « Propriétaire » et « Laboratoire » sont réunies en « Propriétaire et laboratoire » ; les notes « Propriétaire » existantes deviennent lisibles par le laboratoire
+ - import d'une liste d'élèves : l'import complète la liste au lieu de la remplacer ; les élèves retrouvés gardent leurs données, et un élève absent du fichier n'est retiré que s'il est coché et confirmé à l'aperçu
+ - listes de matériel : un responsable peut retirer une liste publique de la diffusion (elle redevient privée), seul son auteur peut la supprimer ; l'export PDF d'un protocole inclut ses listes de matériel associées
+ - planning général : « Prioriser cette réservation » déplace réellement les créneaux déjà en place, qui repassent en demande ; « Libérer » les créneaux fixés est enregistré immédiatement
+ - laboratoire : la feuille de préparation passe de Jour à Semaine d'un clic, et son PDF reprend exactement les filtres affichés à l'écran
+ - demandes : « vider la corbeille » de l'onglet des demandes expirées ne touche plus qu'aux demandes expirées
+ - formulaire de demande : nouveau bouton « ← Retour » pour revenir au planning d'origine
+ - le badge « Demandes de matériel » et les messages non lus se mettent à jour en direct sur les plannings général et laboratoire
+ - plannings : la position dans la grille est conservée à la sortie du plein écran
+ - réglages de l'établissement et remplacements de salles : les modifications attendent le bouton « Enregistrer (n) » au lieu de partir aussitôt
+ - en-têtes de salle plus lisibles, textes des créneaux du planning personnel et du laboratoire qui ne débordent plus, tailles de fichiers affichées à la française (Ko, Mo)
+ - accepter une invitation n'affiche plus de page d'erreur
+ - confidentialité : politique de confidentialité consultable par le lien « Confidentialité » en pied de page ; l'adresse IP d'une demande d'inscription est effacée dès son traitement et la demande est supprimée 6 mois après ; un établissement désactivé est effacé un an après sa désactivation
+ - aide en ligne relue et corrigée sur l'ensemble des pages
+ - renforcement de la sécurité et corrections diverses
+
+## v0.35.0 : 2026-12-28
+ - à savoir : un changement d'adresse e-mail en attente au moment de la mise à jour est à redemander
+ - signaler une image : un bouton en forme de drapeau permet de signaler à l'administration une image ou un schéma déposé par une autre personne. L'image est masquée pour tous dès le premier signalement, jusqu'à la décision d'un administrateur ; l'auteur ne sait pas qui a signalé
+ - administrateurs : nouvelle page « Modération » pour conserver ou retirer une image signalée, et pour restreindre ou suspendre un compte (envoi de fichiers, publication, connexion). Le motif est obligatoire et la personne est prévenue par e-mail
+ - administrateurs : chaque établissement a maintenant un administrateur « responsable », seul à pouvoir nommer ou écarter un autre administrateur ; ce rôle se transmet depuis « Mon compte », et un administrateur peut demander la succession d'un responsable absent
+ - « Mon compte » : un administrateur, un gestionnaire ou un compte laboratoire peut demander un rôle ayant moins de droits, à confirmer par e-mail
+ - « Mon compte » : le changement d'adresse e-mail se confirme en deux fois, depuis l'adresse actuelle puis depuis la nouvelle ; il peut être annulé pendant 48 heures
+ - documents : ajout de fichiers depuis le téléphone par un QR code, ou d'une image par son adresse internet ; un QR code ne sert qu'à un seul envoi
+ - protocoles : les pièces jointes s'ajoutent dès la création du protocole ; elles s'affichent en vignettes, s'ouvrent en grand et ont leur propre menu
+ - protocoles : une image hébergée sur un autre site n'est plus affichée directement, un lien la remplace ; son auteur peut la copier dans ses documents pour qu'elle s'affiche de nouveau
+ - protocoles : une image qui vient d'être envoyée apparaît d'abord comme « Image en préparation » pour les autres lecteurs ; les photos prises en hauteur sont plus nettes
+ - protocoles : un avertissement s'affiche si vous modifiez un protocole utilisé par une demande de matériel imminente, et le planning du laboratoire signale les protocoles modifiés récemment
+ - protocoles : le matériel personnalisé se réordonne par glisser-déposer ; il est désormais affiché dans l'application mobile
+ - éditeur de schémas : nouveaux éléments, potence simple, potence avec noix et tige, ressort
+ - éditeur de plan de salle : la salle s'agrandit et se réduit directement à la souris, les poignées sont plus grandes, et un panneau indique les éléments obligatoires manquants et le résumé du plan
+ - mon planning : les flèches de semaine passent directement par-dessus les semaines de vacances ; les jours fériés et les vacances restent toujours lisibles
+ - demandes : une demande récurrente déjà commencée peut de nouveau être modifiée, à partir de sa prochaine date
+ - confidentialité : nouvelle page « Conditions d'utilisation » et politique de confidentialité complétée (modération, signalements, origine des fichiers déposés) ; un fichier supprimé est effacé définitivement du serveur après 7 jours
+ - site d'information : documentation mise à jour
+ - thèmes clair et sombre : textes et boutons plus lisibles
+ - traitements en arrière-plan (PDF, images, e-mails) plus rapides à démarrer
+ - renforcement de la sécurité et corrections diverses
