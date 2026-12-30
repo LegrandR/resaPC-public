@@ -392,6 +392,8 @@
  - protocoles : une image hébergée sur un autre site n'est plus affichée directement, un lien la remplace ; son auteur peut la copier dans ses documents pour qu'elle s'affiche de nouveau
  - protocoles : une image qui vient d'être envoyée apparaît d'abord comme « Image en préparation » pour les autres lecteurs ; les photos prises en hauteur sont plus nettes
  - protocoles : un avertissement s'affiche si vous modifiez un protocole utilisé par une demande de matériel imminente, et le planning du laboratoire signale les protocoles modifiés récemment
+ - notes de protocole : toute personne qui peut lire un protocole peut maintenant y ajouter une note, privée par défaut ; l'auteur du protocole peut masquer une note publique aux autres lecteurs, sans la supprimer
+ - export PDF d'un protocole : l'auteur indiqué en tête est de nouveau celui du protocole, même si des notes d'autres personnes y figurent
  - protocoles : le matériel personnalisé se réordonne par glisser-déposer ; il est désormais affiché dans l'application mobile
  - éditeur de schémas : nouveaux éléments, potence simple, potence avec noix et tige, ressort
  - éditeur de plan de salle : la salle s'agrandit et se réduit directement à la souris, les poignées sont plus grandes, et un panneau indique les éléments obligatoires manquants et le résumé du plan
