@@ -404,3 +404,16 @@
  - thèmes clair et sombre : textes et boutons plus lisibles
  - traitements en arrière-plan (PDF, images, e-mails) plus rapides à démarrer
  - renforcement de la sécurité et corrections diverses
+
+## v0.36.0 : 2027-01-01
+ - à savoir : chaque fichier envoyé est limité à 10 Mo, pièces jointes des notes comprises
+ - « Mes documents » : la page rassemble maintenant tous vos fichiers, y compris ceux joints à vos notes, avec un filtre par origine, un tri et l'indication du protocole qui les utilise ; elle s'ouvre directement depuis le menu
+ - photos : deux boutons tournent une photo à gauche ou à droite, sans perte de qualité ; la nouvelle orientation est enregistrée à la fermeture de la fenêtre et reprise partout, export PDF compris
+ - photos : elles sont réduites sur votre appareil avant l'envoi, depuis l'ordinateur, le téléphone ou l'application mobile ; l'envoi est plus rapide
+ - envoi par téléphone : un envoi trop lourd ou une coupure de réseau est annoncé clairement
+ - la même fenêtre affiche les images, les PDF et les fichiers sur « Mes documents », la page d'un protocole et sa modification
+ - stockage : chacun est compté pour les fichiers qu'il dépose ; les notes d'un collègue sur votre protocole n'occupent plus votre espace. Un compte qui dépasse son plafond garde ses fichiers, seul l'ajout est refusé
+ - notes de protocole : supprimer une note supprime aussi ses fichiers
+ - export PDF d'un protocole : une photo en hauteur n'est plus coupée en bas de la page
+ - menu : il se replie derrière le bouton ☰ sur les écrans de moins de 1200 pixels de large
+ - renforcement de la sécurité et corrections diverses
