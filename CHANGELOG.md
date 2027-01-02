@@ -417,3 +417,11 @@
  - export PDF d'un protocole : une photo en hauteur n'est plus coupée en bas de la page
  - menu : il se replie derrière le bouton ☰ sur les écrans de moins de 1200 pixels de large
  - renforcement de la sécurité et corrections diverses
+
+## v0.36.1 : 2027-01-02
+ - à savoir : si vous avez téléchargé un export PDF ou iCal du planning avant cette mise à jour, refaites-le pour les semaines A et B à partir du 4 janvier
+ - semaines A et B : l'alternance ne se décale plus au passage de la nouvelle année ; la semaine du 4 janvier est bien une semaine A
+ - plannings : les réservations en semaine A ou B prévues à partir du 4 janvier ont été replacées sur la bonne semaine, le même jour et dans la même salle
+ - administrateurs : dans les options du planning, changer le début de l'année ne modifie plus la case « La première semaine de l'année scolaire est une semaine A » ; l'assistant « Nouvelle année scolaire » reprend votre réglage si l'année est déjà réglée
+ - import d'emploi du temps : « semaine paire » et « semaine impaire » ne sont plus traduites d'office en A ou B, c'est à vous de choisir la correspondance
+ - renforcement de la sécurité et corrections diverses
