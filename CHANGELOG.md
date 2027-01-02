@@ -425,3 +425,7 @@
  - administrateurs : dans les options du planning, changer le début de l'année ne modifie plus la case « La première semaine de l'année scolaire est une semaine A » ; l'assistant « Nouvelle année scolaire » reprend votre réglage si l'année est déjà réglée
  - import d'emploi du temps : « semaine paire » et « semaine impaire » ne sont plus traduites d'office en A ou B, c'est à vous de choisir la correspondance
  - renforcement de la sécurité et corrections diverses
+
+## v0.36.2 : 2027-01-02
+ - informations : à la connexion, la fenêtre des informations non lues s'affiche maintenant toujours, y compris quand le planning s'ouvre sur la dernière date consultée ; il en va de même pour le bilan de vos demandes
+ - informations : si vous n'avez encore rien fait dans cette fenêtre, elle reste proposée à la page suivante ; « Plus tard » la reporte à la prochaine connexion
